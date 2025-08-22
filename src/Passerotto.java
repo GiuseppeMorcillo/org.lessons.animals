@@ -1,4 +1,4 @@
-public class Passerotto extends Animale {
+public class Passerotto extends Animale implements Volante{
     @Override
     public void verso() {
         System.out.println("Cip cip");
@@ -7,5 +7,9 @@ public class Passerotto extends Animale {
     @Override
     public void mangia() {
         System.out.println("Mangio semi");
+    }
+    @Override
+    public void vola(){
+        System.out.println("Sto volandoooo");
     }
 }
